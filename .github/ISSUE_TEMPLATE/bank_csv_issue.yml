@@ -1,0 +1,38 @@
+name: Bank CSV / Excel Import Issue
+description: Report a bank or credit card CSV/Excel file format that did not import cleanly
+labels: ["bank-import"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Please remove real account numbers, personal names, and exact balances before pasting any sample rows.
+  - type: input
+    id: bank
+    attributes:
+      label: Country & Bank / Card Issuer
+      placeholder: e.g. Israel / Max, Germany / DKB, US / Chase
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: File format
+      options:
+        - .csv
+        - .xlsx
+        - .xls
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What looked wrong?
+      placeholder: e.g. Dates swapped (DD/MM vs MM/DD), expenses imported as positive, garbled Hebrew/German characters, header rows skipped
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Anonymized header + 2 sample rows (optional)
+      render: text

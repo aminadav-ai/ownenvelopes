@@ -1,0 +1,24 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in OwnEnvelopes
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Briefly describe what went wrong and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Envelopes
+        2. Tap ...
+        3. See ...
+  - type: input
+    id: environment
+    attributes:
+      label: Device & Browser
+      placeholder: e.g. iPhone Safari (PWA), Android Chrome, Desktop Firefox

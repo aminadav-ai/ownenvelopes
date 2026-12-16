@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest a practical improvement for OwnEnvelopes
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What household budgeting workflow would this help with?
+      description: Describe the real-life scenario you are trying to handle.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Suggested behavior (optional)
+      description: How would you expect it to work while keeping the interface calm and minimal?
