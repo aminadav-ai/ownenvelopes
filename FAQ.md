@@ -16,10 +16,10 @@ Yes. You can keep separate **Personal** and shared **Family** budgets in one swi
 OwnEnvelopes supports multi-line CSVs, `.xlsx` / `.xls` spreadsheets, international date and number formats, and headerless files, plus a **1-click Undo** button for recent import batches. If a specific bank format has quirks, you can open a [Bank CSV / Excel Import Issue](../../issues/new?template=bank_csv_issue.yml) or use the built-in **Report Import Issue** tool (which masks account numbers and amounts before sending).
 
 ## 5. How much does OwnEnvelopes cost?
-OwnEnvelopes is currently free during open beta testing. The first 50 users keep it free forever. After launch, the planned price is a simple one-time payment of **$15 USD** (no recurring annual subscription), including Mobile and Web cloud sync.
+Every new account gets a **30-day free trial** (no credit card required), followed by a simple one-time payment of **$15 USD** (no subscription), including Mobile and Web cloud sync and shared Family Budget access. If your trial ends and you decide not to buy, nothing is charged automatically and your data is never deleted: you keep read-only access and full CSV/JSON export.
 
 ## 6. Can I export or delete my data?
 Yes. You own your data completely. You can export everything in CSV or JSON format in one click from Settings, or permanently delete your account and all cloud data anytime from **Settings -> Delete Account**.
 
 ## 7. Can I test OwnEnvelopes without creating an account?
-Yes. Visit https://ownenvelopes.com to use the full interactive demo right in your browser (with sample budgets for US, UK, Canada, Australia, Germany, and Israel). Demo changes stay strictly in browser memory and reset on refresh.
+Yes. Visit https://ownenvelopes.com to use the full interactive demo right in your browser (with sample budgets for US, UK, Canada, Australia, France, and Israel). Demo changes stay strictly in browser memory and reset on refresh.

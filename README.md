@@ -19,9 +19,9 @@ Calm, zero-based household envelope budgeting (*Ready to Assign* with monthly ro
 | **Import Safety** | Opt-in Payee to Envelope rules (no silent auto-guessing) and 1-click Undo for recent import batches |
 | **Households & Couples** | Separate Personal and shared Family budgets in one switcher; invite a partner by email |
 | **Platforms** | Installable Progressive Web App (PWA) for iOS, Android, and Desktop browsers with cloud sync |
-| **Languages** | English, German (Deutsch), Russian (Русский), Hebrew (עברית, full RTL layout) |
+| **Languages** | English, French (Français), Russian (Русский), Hebrew (עברית, full RTL layout) |
 | **Currencies** | USD ($), EUR (€), GBP (£), CAD (CA$), AUD (A$), ILS (₪) |
-| **Pricing** | Free during open beta testing; the first 50 users keep it free forever. Planned one-time launch price of $15 USD (no annual subscription), including shared Family Budget access |
+| **Pricing** | 30-day free trial (no credit card required), then a simple $15 USD one-time payment (no subscription), including Mobile and Web cloud sync and shared Family Budget access |
 | **Data Ownership** | 1-click CSV and JSON export, self-service permanent account deletion, no third-party ad trackers or pixels |
 
 ## Practical Guides

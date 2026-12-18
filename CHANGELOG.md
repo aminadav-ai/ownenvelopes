@@ -2,6 +2,11 @@
 
 Notable user-facing updates to OwnEnvelopes (https://ownenvelopes.com).
 
+## 2026-12-18
+- Replaced German UI locale and demo preset with French (Français / France). Supported UI languages are now English, French, Russian, and Hebrew (RTL).
+- Added optional custom names in other languages for budgets, groups, accounts, and envelopes (with on-demand Auto-translate) plus a quick language switcher in the header.
+- Updated pricing details to 30-day free trial (no card required), then $15 USD one-time payment (no subscription).
+
 ## 2026-12-16
 - Added [Practical Guides](https://ownenvelopes.com/guides/):
   - Envelope budgeting without sharing bank passwords (manual + CSV/Excel)

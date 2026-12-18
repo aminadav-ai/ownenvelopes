@@ -10,7 +10,7 @@ body:
     id: bank
     attributes:
       label: Country & Bank / Card Issuer
-      placeholder: e.g. Israel / Max, Germany / DKB, US / Chase
+      placeholder: e.g. Israel / Max, France / BNP Paribas, US / Chase
     validations:
       required: true
   - type: dropdown
@@ -28,7 +28,7 @@ body:
     id: issue
     attributes:
       label: What looked wrong?
-      placeholder: e.g. Dates swapped (DD/MM vs MM/DD), expenses imported as positive, garbled Hebrew/German characters, header rows skipped
+      placeholder: e.g. Dates swapped (DD/MM vs MM/DD), expenses imported as positive, garbled Hebrew/French characters, header rows skipped
     validations:
       required: true
   - type: textarea
